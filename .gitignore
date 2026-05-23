@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Conda environment (too large, recreated by environment.yml)
+conda-env/
+
+# Models (downloaded separately, too large for Git)
+models/
+gguf-models/
+merged/
+lora-out/
+
+# Datasets
+datasets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
